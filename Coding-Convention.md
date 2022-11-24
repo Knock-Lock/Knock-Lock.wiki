@@ -24,4 +24,5 @@ branch naming convention
 - release/
 
 
-
+----
+merge된 브렌치 삭제
